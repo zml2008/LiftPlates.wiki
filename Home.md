@@ -10,7 +10,7 @@ The configuration for LiftPlates is stored in plugins/LiftPlates/config.yml. Rem
   **Default**: _true_
   Whether to treat a bunch of pressure plate lifts next to each other with the same base block type as the same lift
 * Setting: special-blocks
-  **Default**: See the [special blocks wiki page](Special_Blocks)
+  **Default**: See the [special blocks wiki page](wiki/Special_Blocks)
   Allow configuration of which block types have special functionality
 * Setting: max-lift-size
   **Default**: _5_
