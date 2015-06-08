@@ -1,10 +1,10 @@
 LiftPlates
 ==========
-LiftPlates is a small plugin for Bukkit (and soon Spout) that provides moving elevators constructed with pressure plates and special control blocks. This plugin was inspired by the no longer maintained Elevators plugin, though with quite a few major differences.
+LiftPlates is a small plugin for Sponge that provides moving elevators constructed with pressure plates and special control blocks. This plugin was inspired by the no longer maintained Elevators plugin, though with quite a few major differences.
 
 Configuration
 -------------
-The configuration for LiftPlates is stored in plugins/LiftPlates/config.yml. Remember to use four spaces for indentation, not tabs! The options are:
+The configuration for LiftPlates is stored in plugins/LiftPlates/liftplates.conf. The options are:
 
 * Setting: recursive-lifts<br>
   **Default**: _true_<br>
